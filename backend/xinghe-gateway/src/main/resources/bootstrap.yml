@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: xinghe-gateway
+  profiles:
+    active: dev

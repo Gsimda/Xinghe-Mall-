@@ -1,0 +1,4 @@
+com.xinghe.common.security.service.PermissionService
+com.xinghe.common.security.config.ResourceServerConfig
+com.xinghe.common.security.exception.MyAccessDeniedHandler
+com.xinghe.common.security.exception.MyAuthenticationEntryPoint

@@ -1,0 +1,2 @@
+com.xinghe.common.sms.property.AliyunSmsProperties
+com.xinghe.common.sms.service.impl.AliyunSmsService

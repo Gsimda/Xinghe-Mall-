@@ -1,0 +1,144 @@
+@use "./reset";
+
+/* ============ Apple 扁平化设计语言（全局） ============ */
+
+.app-container {
+  padding: 16px;
+}
+
+/* 1. 卡片：大圆角 + 柔和弥散阴影 + 去边框 */
+.el-card {
+  --el-card-border-color: transparent;
+  border: none;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(15, 42, 67, 0.06);
+
+  &.is-always-shadow {
+    box-shadow: 0 6px 32px rgba(15, 42, 67, 0.08);
+  }
+
+  .el-card__header {
+    padding: 18px 22px 12px;
+    font-weight: 600;
+    font-size: 15px;
+    border-bottom: none;
+  }
+
+  .el-card__body {
+    padding: 12px 22px 22px;
+  }
+}
+
+/* 2. 按钮：大圆角 + 柔和阴影 */
+.el-button {
+  border-radius: 10px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+
+  &.el-button--primary {
+    box-shadow: 0 2px 10px rgba(15, 42, 67, 0.18);
+  }
+}
+
+/* 3. 输入框：大圆角 + 去硬边框 */
+.el-input__wrapper,
+.el-textarea__inner {
+  border-radius: 10px;
+}
+
+/* 4. 表格：圆角 + 更轻的分隔线 */
+.el-table {
+  border-radius: 12px;
+
+  th.el-table__cell {
+    font-weight: 600;
+  }
+}
+
+/* 5. 分页、弹窗、抽屉圆角统一 */
+.el-pagination.is-background .el-pager li,
+.el-pagination.is-background .btn-prev,
+.el-pagination.is-background .btn-next {
+  border-radius: 8px;
+}
+
+.el-dialog {
+  border-radius: 16px;
+}
+
+.el-drawer {
+  border-radius: 16px 0 0 16px;
+}
+
+/* 6. 搜索容器：卡片化 */
+.search-container {
+  padding: 20px 20px 4px;
+  margin-bottom: 16px;
+  background-color: var(--el-bg-color-overlay);
+  border: none;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(15, 42, 67, 0.06);
+}
+
+/* 7. 表格容器卡片头 */
+.table-container > .el-card__header {
+  padding: calc(var(--el-card-padding) - 8px) var(--el-card-padding);
+}
+
+/* 8. 链接色 */
+.link-type,
+.link-type:focus {
+  color: #0f2a43;
+  cursor: pointer;
+
+  &:hover {
+    color: #d4a017;
+  }
+}
+
+/* 9. 侧边栏菜单定制（藏青金主题） */
+.sidebar-container {
+  .el-menu-item {
+    position: relative;
+    height: 46px;
+    line-height: 46px;
+    margin: 2px 8px;
+    border-radius: 12px;
+
+    &.is-active {
+      background: rgba(212, 160, 23, 0.12) !important;
+      color: #d4a017 !important;
+      font-weight: 600;
+
+      /* 金色左侧竖条指示器 */
+      &::before {
+        position: absolute;
+        left: 0;
+        top: 50%;
+        width: 3px;
+        height: 18px;
+        content: "";
+        background: #d4a017;
+        border-radius: 2px;
+        transform: translateY(-50%);
+      }
+    }
+
+    &:hover {
+      background: rgba(212, 160, 23, 0.06) !important;
+      color: #d4a017 !important;
+    }
+  }
+
+  .el-sub-menu__title {
+    height: 46px;
+    line-height: 46px;
+    margin: 2px 8px;
+    border-radius: 12px;
+
+    &:hover {
+      background: rgba(212, 160, 23, 0.06) !important;
+      color: #d4a017 !important;
+    }
+  }
+}

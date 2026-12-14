@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="xh-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f2a43"/>
+      <stop offset="100%" stop-color="#16375a"/>
+    </linearGradient>
+  </defs>
+  <!-- 圆角方底 -->
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#xh-bg)"/>
+  <!-- 禾苗：两片叶 -->
+  <path d="M32 48 C30 38 28 32 22 27 C26 33 27 39 27 45 Z" fill="#ffffff" opacity="0.95"/>
+  <path d="M32 48 C34 38 36 32 42 27 C38 33 37 39 37 45 Z" fill="#ffffff" opacity="0.8"/>
+  <!-- 茎 -->
+  <rect x="31" y="26" width="2.5" height="22" rx="1.25" fill="#ffffff" opacity="0.9"/>
+  <!-- 星 -->
+  <path d="M32 12 L35.2 18.8 L42.5 19.7 L37.2 24.8 L38.6 32 L32 28.4 L25.4 32 L26.8 24.8 L21.5 19.7 L28.8 18.8 Z" fill="#FFD54F"/>
+</svg>

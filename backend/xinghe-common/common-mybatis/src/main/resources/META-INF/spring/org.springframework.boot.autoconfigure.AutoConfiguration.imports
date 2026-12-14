@@ -1,0 +1,2 @@
+com.xinghe.common.mybatis.config.MybatisPlusConfig
+com.xinghe.common.mybatis.handler.MyMetaObjectHandler

@@ -1,0 +1,4 @@
+  com.xinghe.common.web.config.WebMvcConfig
+  com.xinghe.common.web.config.FeignConfig
+  com.xinghe.common.web.exception.GlobalExceptionHandler
+  com.xinghe.common.web.aspect.DuplicateSubmitAspect
